@@ -6,4 +6,4 @@ After confirming your character's choices you will be given a starter kit.
 
 The starter kit will give you a chakra paper, some kunai, the headband based on your provenance choice;
 
-The chakra paper will give one of the five basic natures between: Water, Fire, Earth, Wind and Lightning
+Lastly, right clicking the chakra paper will give one of the five basic natures between: Water, Fire, Earth, Wind and Lightning and a small chance of obtaining a Kekkei Genkai.
