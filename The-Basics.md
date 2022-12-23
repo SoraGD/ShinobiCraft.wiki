@@ -2,7 +2,7 @@ You're joining your world as a ninja, you have a chakra system to cast attacks.
 
 After spawning you can open the character sheet (Button V) to choose your character's provenance and clan;
 
-You spawn with a starter kit, which everyone has on join.
+After confirming your character's choices you will be given a starter kit.
 
 The starter kit will give you a chakra paper, some kunai, the headband based on your provenance choice;
 
