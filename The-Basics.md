@@ -1,6 +1,6 @@
 You're joining your world as a ninja, you have a chakra system to cast attacks.
 
-After spawning you can open the character sheet (Button V) to choose your character's provenance and clan;
+After spawning you can open the character sheet (Button V) to choose your character's provenance and clan and eye structure;
 
 After confirming your character's choices you will be given a starter kit.
 
